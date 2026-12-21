@@ -1,0 +1,21 @@
+qr_code,property_no,description,serial_no,owner_office,owner_office_name,end_user,end_user_position,building,room,date_acquired,unit_cost,item_condition
+TSU-3SJDRPECB6,PN-2021-0001,Desktop computer (Core i5 / 8GB / 512GB SSD) with 22in monitor,FAKE-DT-48213,CCS,College of Computer Studies,Juan Dela Cruz,Instructor I,CCS Building,Computer Lab 1,2021-06-14,42500.00,Serviceable
+TSU-1N8VV8HW71,PN-2021-0002,Desktop computer (Core i5 / 8GB / 512GB SSD) with 22in monitor,FAKE-DT-48214,CCS,College of Computer Studies,Juan Dela Cruz,Instructor I,CCS Building,Computer Lab 1,2021-06-14,42500.00,Serviceable
+TSU-RC2061VK3Y,PN-2021-0003,Laser printer monochrome A4,FAKE-PR-11092,CCS,College of Computer Studies,Maria Santos,Department Secretary,CCS Building,Dean's Office,2021-08-02,15800.00,Serviceable
+TSU-T44VP5CAZA,PN-2022-0004,LCD projector 3500 lumens,FAKE-PJ-77310,CCS,College of Computer Studies,Pedro Reyes,Assistant Professor II,CCS Building,Room 203,2022-01-20,32000.00,Serviceable
+TSU-NMAMAQWN0W,PN-2022-0005,Network switch 24-port gigabit,FAKE-NS-50021,MIS,Management Information Systems Office,Ana Garcia,IT Officer I,Administration Building,Server Room,2022-03-11,18750.00,Serviceable
+TSU-S3CGVRFH8G,PN-2022-0006,Uninterruptible power supply 1500VA,FAKE-UP-30987,MIS,Management Information Systems Office,Ana Garcia,IT Officer I,Administration Building,Server Room,2022-03-11,9900.00,Needs repair
+TSU-NCZV7SQNTK,PN-2022-0007,Laptop computer (Core i7 / 16GB / 1TB SSD),FAKE-LT-91845,COE,College of Engineering,Jose Mendoza,Associate Professor I,Engineering Building,Faculty Room,2022-07-05,58900.00,Serviceable
+TSU-WCV7K5J0CC,PN-2022-0008,Digital multimeter,FAKE-MM-20456,COE,College of Engineering,Carlos Bautista,Laboratory Technician,Engineering Building,Electronics Lab,2022-07-18,3450.00,Serviceable
+TSU-593ZT2AHDX,PN-2022-0009,Oscilloscope 100MHz 2-channel,FAKE-OS-66721,COE,College of Engineering,Carlos Bautista,Laboratory Technician,Engineering Building,Electronics Lab,2022-07-18,27600.00,Serviceable
+TSU-P5QJ80ZANW,PN-2023-0010,Steel filing cabinet 4-drawer,,REG,Office of the University Registrar,Liza Navarro,Registrar III,Administration Building,Registrar's Office,2023-02-09,8200.00,Serviceable
+TSU-VRC4MZCHV3,PN-2023-0011,Document scanner duplex,FAKE-SC-40318,REG,Office of the University Registrar,Liza Navarro,Registrar III,Administration Building,Registrar's Office,2023-02-09,21300.00,Serviceable
+TSU-K54K55SBXX,PN-2023-0012,Split-type air conditioner 2.0HP inverter,FAKE-AC-88902,REG,Office of the University Registrar,Ramon Villanueva,Administrative Aide IV,Administration Building,Records Room,2023-04-27,46500.00,Serviceable
+TSU-5V6DRSAASP,PN-2023-0013,Executive office table,,CAS,College of Arts and Sciences,Grace Aquino,Dean,CAS Building,Dean's Office,2023-05-15,12500.00,Serviceable
+TSU-HTX5TBM55V,PN-2023-0014,Smart TV 55in (classroom display),FAKE-TV-73155,CAS,College of Arts and Sciences,Mark Ramos,Instructor II,CAS Building,Room 105,2023-06-01,29990.00,Serviceable
+TSU-8MEW7580DZ,PN-2023-0015,Compound microscope,FAKE-MC-12007,CAS,College of Arts and Sciences,Elena Torres,Laboratory Technician,CAS Building,Biology Lab,2023-08-21,18400.00,Serviceable
+TSU-0M7MRYSZSR,PN-2023-0016,Compound microscope,FAKE-MC-12008,CAS,College of Arts and Sciences,Elena Torres,Laboratory Technician,CAS Building,Biology Lab,2023-08-21,18400.00,Unserviceable
+TSU-CABBXYRB0D,PN-2024-0017,Library book scanner,FAKE-BS-55603,LIB,University Library,Rosa Fernandez,Librarian II,Library Building,Circulation Area,2024-01-16,64000.00,Serviceable
+TSU-YVZFFWPPE6,PN-2024-0018,Desktop computer (Core i3 / 8GB / 256GB SSD) OPAC terminal,FAKE-DT-60412,LIB,University Library,Rosa Fernandez,Librarian II,Library Building,Circulation Area,2024-01-16,31500.00,Serviceable
+TSU-48RWRTM5TZ,PN-2024-0019,Wireless access point,FAKE-AP-27764,MIS,Management Information Systems Office,Ana Garcia,IT Officer I,Library Building,Reading Area,2024-03-04,7600.00,Serviceable
+TSU-8CMFWYQ281,PN-2024-0020,Monobloc chairs (set of 10),,SAS,Office of Student Affairs and Services,Paolo Castillo,Student Affairs Officer,Student Center,Function Hall,2024-05-10,4500.00,Serviceable
